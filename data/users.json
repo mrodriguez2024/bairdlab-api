@@ -1,0 +1,26 @@
+[
+  {
+    "id": "user-admin",
+    "username": "admin",
+    "displayName": "Avery Admin",
+    "role": "Admin",
+    "salt": "5d7c0bb0edb3f9e8636140862a200705",
+    "passwordHash": "591886339f3cd890322f5ec129ca1dcd775331be5f5e41fed48b0e185f05b10007ef3678e5e7984833979e574f91b09284e4892620bfacd168557392b96c3843"
+  },
+  {
+    "id": "user-dev",
+    "username": "dev",
+    "displayName": "Devon Research",
+    "role": "Dev",
+    "salt": "b9ca1e16b09813ed8665ea7e09aaf067",
+    "passwordHash": "d1cdee534935c6f2b991da38417edbf882ebe64deaa711d011a5c4ed9225ae16642446b3d9f8d566ec33bf774ff0948a28f299ee4ece3768acc59334a918aacb"
+  },
+  {
+    "id": "user-viewer",
+    "username": "viewer",
+    "displayName": "Valerie Observer",
+    "role": "Viewer",
+    "salt": "026988a36ca47281a3fffd1624b933cc",
+    "passwordHash": "be42bc5652f0b44000758c0a12a63223a0f8ffe7b33bc1dcd763d03868eec8f1368963aef379e07fe24cebee4774fc20f80103ff359a0e7db13556ee0ecdd8ea"
+  }
+]

@@ -1,0 +1,339 @@
+{
+  "phase": {
+    "code": "phase-1",
+    "name": "3i BAIRD Lab Operational Hub",
+    "subtitle": "Phase 1: Proof of Concept",
+    "targetCompletion": "2026-06-30",
+    "objective": "Bring the lab to operational readiness so Model A and Model B can execute repeatable internal workflows.",
+    "readinessDefinition": "Operational status means the three foundational tracks can support secure delivery of work products and active model workflows."
+  },
+  "announcements": [
+    {
+      "id": "announce-1",
+      "label": "Current focus",
+      "detail": "Close the deployment gateway, normalize the dataset schema, and connect Model A outputs into Model B simulation inputs."
+    },
+    {
+      "id": "announce-2",
+      "label": "Operational gate",
+      "detail": "Phase 1 readiness requires each track to exceed 70% and both core models to reach Testing or Running Workflows."
+    }
+  ],
+  "tracks": [
+    {
+      "id": "infrastructure",
+      "name": "Infrastructure",
+      "accent": "teal",
+      "purpose": "Provision the secure internal platform for hosting services, artifacts, logs, and AI deployments.",
+      "currentMilestone": "Internal deployment gateway and observability baseline",
+      "targetCompletion": "2026-04-30",
+      "tasks": [
+        {
+          "id": "infra-1",
+          "title": "Provision secure compute baseline",
+          "owner": "Platform Team",
+          "description": "Stand up the internal VM footprint, reverse proxy, TLS termination, and hardened network rules.",
+          "status": "Completed",
+          "dateStarted": "2026-01-12",
+          "dateCompleted": "2026-02-02",
+          "linkedModels": [
+            "model-a",
+            "model-b"
+          ]
+        },
+        {
+          "id": "infra-2",
+          "title": "Containerize Model A service",
+          "owner": "ML Ops",
+          "description": "Package the material selector inference path for repeatable deployment and rollback.",
+          "status": "Completed",
+          "dateStarted": "2026-02-03",
+          "dateCompleted": "2026-02-18",
+          "linkedModels": [
+            "model-a"
+          ]
+        },
+        {
+          "id": "infra-3",
+          "title": "Create deployment gateway for experimental AI tools",
+          "owner": "Platform Team",
+          "description": "Expose a controlled internal landing zone for hosted text, image, audio, and video model deployments.",
+          "status": "In Progress",
+          "dateStarted": "2026-02-20",
+          "dateCompleted": null,
+          "linkedModels": [
+            "model-a",
+            "model-b"
+          ]
+        },
+        {
+          "id": "infra-4",
+          "title": "Implement centralized logs and artifact retention",
+          "owner": "Platform Team",
+          "description": "Route service logs and generated artifacts into structured storage with basic retention policy.",
+          "status": "In Progress",
+          "dateStarted": "2026-02-24",
+          "dateCompleted": null,
+          "linkedModels": [
+            "model-a",
+            "model-b"
+          ]
+        },
+        {
+          "id": "infra-5",
+          "title": "Baseline observability and backups",
+          "owner": "Site Reliability",
+          "description": "Add uptime checks, service health signals, and scheduled backups for the hub and hosted services.",
+          "status": "Not Started",
+          "dateStarted": null,
+          "dateCompleted": null,
+          "linkedModels": [
+            "model-a",
+            "model-b"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "knowledge",
+      "name": "Knowledge",
+      "accent": "cyan",
+      "purpose": "Define the domain knowledge, scoring logic, and operating rules that drive Model A and downstream reporting.",
+      "currentMilestone": "Selector scoring pipeline connected to curated materials knowledge base",
+      "targetCompletion": "2026-05-15",
+      "tasks": [
+        {
+          "id": "know-1",
+          "title": "Define material ontology",
+          "owner": "Knowledge Engineering",
+          "description": "Establish the core concept map, synonyms, and scoring dimensions for candidate materials.",
+          "status": "Completed",
+          "dateStarted": "2026-01-15",
+          "dateCompleted": "2026-02-01",
+          "linkedModels": [
+            "model-a"
+          ]
+        },
+        {
+          "id": "know-2",
+          "title": "Assemble retrieval sources",
+          "owner": "Knowledge Engineering",
+          "description": "Curate the internal literature, reports, and source references that power research retrieval.",
+          "status": "Completed",
+          "dateStarted": "2026-01-22",
+          "dateCompleted": "2026-02-12",
+          "linkedModels": [
+            "model-a"
+          ]
+        },
+        {
+          "id": "know-3",
+          "title": "Build selector scoring workflow",
+          "owner": "Model A Team",
+          "description": "Turn the ontology and evidence model into a ranking workflow usable by Model A.",
+          "status": "In Progress",
+          "dateStarted": "2026-02-14",
+          "dateCompleted": null,
+          "linkedModels": [
+            "model-a"
+          ]
+        },
+        {
+          "id": "know-4",
+          "title": "Connect Model A outputs to simulation inputs",
+          "owner": "Integration Team",
+          "description": "Map material recommendations into structured parameter payloads for Model B simulation runs.",
+          "status": "In Progress",
+          "dateStarted": "2026-02-28",
+          "dateCompleted": null,
+          "linkedModels": [
+            "model-a",
+            "model-b"
+          ]
+        },
+        {
+          "id": "know-5",
+          "title": "Draft report review rubric",
+          "owner": "Research Operations",
+          "description": "Create the quality rubric for evaluating generated reports, summaries, and experiment memos.",
+          "status": "Not Started",
+          "dateStarted": null,
+          "dateCompleted": null,
+          "linkedModels": [
+            "model-a",
+            "model-b"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dataset",
+      "name": "Dataset",
+      "accent": "green",
+      "purpose": "Prepare the simulation-ready datasets, validation slices, and experiment history required by both models.",
+      "currentMilestone": "Validated dataset snapshot v0.2 with experiment registry",
+      "targetCompletion": "2026-05-31",
+      "tasks": [
+        {
+          "id": "data-1",
+          "title": "Inventory legacy datasets",
+          "owner": "Data Engineering",
+          "description": "Catalog the raw datasets, provenance notes, and gaps across prior BAIRD Lab efforts.",
+          "status": "Completed",
+          "dateStarted": "2026-01-10",
+          "dateCompleted": "2026-01-26",
+          "linkedModels": [
+            "model-a",
+            "model-b"
+          ]
+        },
+        {
+          "id": "data-2",
+          "title": "Normalize dataset schema",
+          "owner": "Data Engineering",
+          "description": "Align field naming, units, and identifiers so Model A and Model B can consume the same core entities.",
+          "status": "In Progress",
+          "dateStarted": "2026-02-05",
+          "dateCompleted": null,
+          "linkedModels": [
+            "model-a",
+            "model-b"
+          ]
+        },
+        {
+          "id": "data-3",
+          "title": "Generate simulation-ready snapshot v0.2",
+          "owner": "Simulation Data Team",
+          "description": "Produce a stable snapshot with versioned metadata for repeatable simulator runs.",
+          "status": "In Progress",
+          "dateStarted": "2026-02-19",
+          "dateCompleted": null,
+          "linkedModels": [
+            "model-b"
+          ]
+        },
+        {
+          "id": "data-4",
+          "title": "Label validation set for Model A",
+          "owner": "Evaluation Team",
+          "description": "Create a labeled benchmark set for comparing selector outputs against expert judgment.",
+          "status": "Not Started",
+          "dateStarted": null,
+          "dateCompleted": null,
+          "linkedModels": [
+            "model-a"
+          ]
+        },
+        {
+          "id": "data-5",
+          "title": "Create experiment result registry",
+          "owner": "Research Operations",
+          "description": "Track each simulation run, dataset version, and report bundle so outcomes remain auditable.",
+          "status": "Completed",
+          "dateStarted": "2026-02-01",
+          "dateCompleted": "2026-02-16",
+          "linkedModels": [
+            "model-a",
+            "model-b"
+          ]
+        }
+      ]
+    }
+  ],
+  "models": [
+    {
+      "id": "model-a",
+      "name": "Model A",
+      "subtitle": "Material Selector",
+      "status": "In Development",
+      "owner": "Knowledge Track",
+      "nextGate": "Finalize scoring workflow and validate against the curated benchmark set.",
+      "lastUpdated": "2026-03-05"
+    },
+    {
+      "id": "model-b",
+      "name": "Model B",
+      "subtitle": "Virtual Simulator",
+      "status": "Testing",
+      "owner": "Dataset + Infrastructure",
+      "nextGate": "Run end-to-end simulations using structured inputs from Model A candidate outputs.",
+      "lastUpdated": "2026-03-06"
+    }
+  ],
+  "workProducts": [
+    {
+      "id": "wp-1",
+      "title": "Phase 1 readiness report",
+      "type": "Report",
+      "href": "/artifacts/phase1-readiness-report.html",
+      "summary": "Executive snapshot of progress, blockers, and next gates.",
+      "updatedAt": "2026-03-05"
+    },
+    {
+      "id": "wp-2",
+      "title": "Lab kickoff presentation",
+      "type": "Presentation",
+      "href": "/artifacts/lab-kickoff-presentation.html",
+      "summary": "Track objectives, sequencing, and expected outputs for Phase 1.",
+      "updatedAt": "2026-02-08"
+    },
+    {
+      "id": "wp-3",
+      "title": "Dataset snapshot v0.2",
+      "type": "Dataset Snapshot",
+      "href": "/artifacts/dataset-snapshot-v0.2.json",
+      "summary": "Structured sample of the normalized simulation-ready dataset.",
+      "updatedAt": "2026-03-01"
+    },
+    {
+      "id": "wp-4",
+      "title": "Simulation result set 004",
+      "type": "Simulation Result",
+      "href": "/artifacts/simulation-result-004.json",
+      "summary": "Representative output package for Model B validation runs.",
+      "updatedAt": "2026-03-04"
+    },
+    {
+      "id": "wp-5",
+      "title": "Deployment gateway log extract",
+      "type": "Log",
+      "href": "/artifacts/deployment-gateway-log.txt",
+      "summary": "Starter operational log excerpt for deployment gateway testing.",
+      "updatedAt": "2026-03-06"
+    }
+  ],
+  "deployments": [
+    {
+      "id": "deploy-text",
+      "title": "Text generation workspace",
+      "category": "Text",
+      "status": "Internal Pilot",
+      "endpoint": "Planned internal route: /deployments/text",
+      "summary": "Reserved for research drafting, summarization, and analyst copilots once the gateway is complete."
+    },
+    {
+      "id": "deploy-image",
+      "title": "Image generation workspace",
+      "category": "Image",
+      "status": "Planned",
+      "endpoint": "Pending GPU deployment lane",
+      "summary": "Will support concept visualization, chart enrichment, and figure generation for internal reports."
+    },
+    {
+      "id": "deploy-audio",
+      "title": "Audio generation workspace",
+      "category": "Audio",
+      "status": "Planned",
+      "endpoint": "Pending service packaging",
+      "summary": "Intended for narrated summaries, spoken briefings, and experiment walkthrough outputs."
+    },
+    {
+      "id": "deploy-video",
+      "title": "Video generation workspace",
+      "category": "Video",
+      "status": "Backlog",
+      "endpoint": "Deferred until gateway and storage layers are stabilized",
+      "summary": "Future lane for simulation explainers and internal demonstration assets."
+    }
+  ]
+}

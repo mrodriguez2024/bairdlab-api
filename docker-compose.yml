@@ -1,0 +1,18 @@
+version: '3.8'
+
+services:
+  baird-db:
+    image: postgres:16-alpine
+    container_name: baird-lab-postgres
+    restart: unless-stopped
+    ports:
+      - "${DB_PORT:-5497}:5432"
+    environment:
+      POSTGRES_USER: ${DB_USERNAME:-bairdadmin}
+      POSTGRES_PASSWORD: ${DB_PASSWORD:-BairdLab2026!Secure}
+      POSTGRES_DB: ${DB_NAME:-baird_lab}
+    volumes:
+      - baird_pgdata:/var/lib/postgresql/data
+
+volumes:
+  baird_pgdata:
